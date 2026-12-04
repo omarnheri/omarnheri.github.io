@@ -131,9 +131,13 @@ facebook:
 og_image: og-image.png
 og_description:
 social:
-  type:
-  name:
+  type: Person
+  name: "Omar Nheri"
   links:
+    - "https://omarnheri.github.io"
+    - "https://www.linkedin.com/in/omar-nheri-5a46663a9"
+    - "https://www.researchgate.net/profile/Omar-Nheri"
+    - "https://github.com/omarnheri"
 
 # Analytics
 analytics:
