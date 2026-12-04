@@ -37,9 +37,14 @@
     "layout/sidebar";
 
 .author__avatar img {
-    width: 100%;
-    aspect-ratio: 1 / 1;
+    width: 36px;
+    height: 36px;
     object-fit: cover;
     object-position: center 20%;
     border-radius: 50%;
+
+    @include breakpoint($large) {
+        width: 175px;
+        height: 175px;
+    }
 }
