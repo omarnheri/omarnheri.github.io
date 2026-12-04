@@ -48,3 +48,48 @@
         height: 175px;
     }
 }
+
+
+/* Academic website customization */
+
+.page__title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2em;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.page__content {
+    font-size: 1.05em;
+    line-height: 1.75;
+}
+
+.page__content h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.45em;
+    font-weight: 600;
+    margin-top: 1.8em;
+    padding-bottom: 0.3em;
+}
+
+.author__name {
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.author__bio {
+    line-height: 1.5;
+}
+
+.masthead {
+    border-bottom: 2px solid #61758a;
+}
+
+.greedy-nav a {
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.page__content a {
+    text-underline-offset: 3px;
+}
