@@ -34,5 +34,12 @@
 
     "layout/page",
     "layout/archive",
-    "layout/sidebar"
-;
+    "layout/sidebar";
+
+.author__avatar img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 50%;
+}
