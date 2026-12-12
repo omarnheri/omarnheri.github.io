@@ -35,6 +35,5 @@ Two counterexamples demonstrate that absolute continuity and bounded variation a
 
 **Keywords:** Measure Theory, Functional Analysis, Banach Spaces, Bochner Integration, Radon–Nikodym Property, Compact Operators.
 
-[Download Bachelor's Thesis (PDF)](/files/Bachelorarbeit_Omar_Nheri.pdf)
-
+[Download Bachelor's Thesis (PDF)](/files/Bachelorarbeit_Omar_Nheri_v2.pdf)
 Language: German.
